@@ -24,7 +24,7 @@
     course: 'FALL AET 350C 2026',
     school: ['Department of Arts and Entertainment Technologies', 'The University of Texas at Austin'],
     builders: [
-      'Cameron Allison', 'Dana Cano', 'Nicholas Cantu', 'Lillian Coan', 'Ezra Estrada',
+      'Cameron Allison', 'Nova Cano', 'Nicholas Cantu', 'Lillian Coan', 'Ezra Estrada',
       'Alexa Field', 'Michael Game', 'Arielle Hernandez', 'Luna Hernandez', 'Heather Kim', 'Asher Kime',
       'Ozzie Lask', 'Rodolfo Martinez Martine', 'Eric Moczygemba', 'Stefany Ortiz', 'Marcelo Pacheco',
       'Leia Phillips', 'Hayden Porter', 'Daniel Portillo', 'Elena Salinas', 'Hudson Thomas', 'Hengyu Zhou',
