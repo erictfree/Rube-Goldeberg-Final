@@ -82,6 +82,7 @@ void main() {
 
   registerScene({
     name: 'countdown',
+    timeout: 60, // runs past the usual 20 s cutoff; let the launch finish
     seed: 7,
     voice: 'thunk',
     pipe: { line: '#9fd8ff', weight: 3, glow: '#3a9cff' }, // the shared pipes, styled as a glowing docking ring

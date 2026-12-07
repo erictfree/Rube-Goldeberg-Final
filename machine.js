@@ -286,7 +286,8 @@ function advance() {
   }
 
   M.frame++;
-  if (M.state !== 'done' && M.seconds > 20) {
+  // Long scenes can opt in to a later cutoff with `timeout` (seconds); everyone else gets 20.
+  if (M.state !== 'done' && M.seconds > (M.scene.timeout || 20)) {
     M.problem = M.problem || 'TIMEOUT';
     M.state = 'done';
   }
