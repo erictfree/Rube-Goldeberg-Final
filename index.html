@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Class Rube Goldberg Machine</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #1b1b1b; }
+      body { display: flex; align-items: center; justify-content: center; }
+      /* fill the window, keeping the 16:9 shape */
+      canvas { width: min(100vw, 177.78vh) !important; height: min(100vh, 56.25vw) !important; }
+    </style>
+    <script src="lib/p5.min.js"></script>
+    <script src="lib/p5.sound.min.js"></script>
+    <script src="lib/matter.min.js"></script>
+    <script src="machine.js"></script>
+    <!-- one line per scene, in montage order -->
+    <script src="scenes/title.js"></script>
+    <script src="scenes/reactor.js"></script>
+    <script src="scenes/finale.js"></script>
+  </head>
+  <body></body>
+</html>
