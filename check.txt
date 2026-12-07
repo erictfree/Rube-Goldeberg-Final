@@ -1,0 +1,5 @@
+Daniel Portillo: his zip really has no scene. It's 21 KB and has no lib/, no assets and an empty scenes/ folder. He needs to resubmit.
+Ezra Estrada: bowl.js isn't anywhere in his zip, so kandinsky.js is the only scene he sent.
+Hayden Porter: his zip stores paths with Windows backslashes, so my first listing showed nothing for it. Unpacking it worked, and its contents match what I imported: eye.js plus the 9 sounds.
+Ozzie Lask's zip size: it's about twice the size of the others because it includes his .git folder. There are no extra assets in it.
+Assets: only Porter (eye/) and Zhou (windows/) had scene asset folders. Every other zip has only the kit's Rube's Wild Ride.mp3, which is identical to ours.
