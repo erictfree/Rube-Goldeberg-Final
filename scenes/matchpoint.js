@@ -122,6 +122,7 @@ void main() {
 
   registerScene({
     name: 'matchpoint',
+    timeout: 35, // runs past the usual 20 s cutoff; let the rally finish
     seed: 52,
     voice: 'pluck',
     pipe: { line: '#3a332b', weight: 3 },
