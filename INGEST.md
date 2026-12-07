@@ -67,4 +67,4 @@ Keep it short:
 
 Update this line with each ingest.
 
-`title` → `kandinsky` → `cheeseworks` → `pinball` → `cocoa` → `kong` → `dungeon` → `matchpoint` → `hollow` → `ocean` → `eye` → `windows` → `reactor` → `finale`. The other scene files in `scenes/` are kept but not in the show.
+`title` → `countdown` → `kandinsky` → `cheeseworks` → `pinball` → `cocoa` → `kong` → `dungeon` → `matchpoint` → `hollow` → `ocean` → `eye` → `windows` → `reactor` → `finale`. The other scene files in `scenes/` are kept but not in the show.
